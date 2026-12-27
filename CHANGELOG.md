@@ -1,5 +1,8 @@
 ### 2.0.3 (Next)
 
+* [#59](https://github.com/mongoid/mongoid-scroll/pull/59): Pin GitHub Actions to commit SHAs, and have Dependabot update ruby-gem-release and its release workflow in one pull request - [@dblock](https://github.com/dblock).
+* [#59](https://github.com/mongoid/mongoid-scroll/pull/59): Update danger-pr-comment to 0.4.0 - [@dblock](https://github.com/dblock).
+* [#59](https://github.com/mongoid/mongoid-scroll/pull/59): Upgrade ruby-gem-release to 0.12.0 - [@dblock](https://github.com/dblock).
 * Your contribution here.
 
 ### 2.0.2 (2026/11/24)

@@ -125,3 +125,8 @@ Metrics/BlockLength:
       - Exclude
   Exclude:
     - Gemfile
+
+# Actions are pinned to full commit SHAs with a version comment.
+Layout/LineLength:
+  AllowedPatterns:
+  - "uses: "

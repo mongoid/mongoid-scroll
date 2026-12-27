@@ -9,6 +9,7 @@ changelog
 config
 DateTime
 dblock
+Dependabot
 deserialize
 Doubrovkine
 embeddable
@@ -50,6 +51,7 @@ RuboCop
 RubyGems
 Scrollable
 serializer
+SHAs
 SimpleCov
 storageEngine
 subclasses
